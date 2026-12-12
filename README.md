@@ -35,7 +35,7 @@ From these interviews, the team derived **10 consolidated findings (`F1`–`F10`
 
 ## Design Process & Prototypes
 
-### 1. Low-Fidelity Paper Prototype (`deliverables/assignment-2/low-fidelity-prototype/`)
+### 1. Low-Fidelity Paper Prototype (`deliverables/low-fidelity-prototype/`)
 
 A two-sheet hand-drawn prototype mapped the end-to-end operator journey and explicit error/recovery branches before high-fidelity UI work:
 
@@ -44,7 +44,7 @@ A two-sheet hand-drawn prototype mapped the end-to-end operator journey and expl
 
 | Sheet 1 — Setup & Pre-Flight (`S1`–`S6b`) | Sheet 2 (Part 1) — Live Mission, Survivor & Hazard (`S7`–`S12b`) | Sheet 2 (Part 2) — Battery, Failsafes & Completion (`S13`–`S17`) |
 | :---: | :---: | :---: |
-| ![Low-Fidelity Sheet 1](deliverables/assignment-2/low-fidelity-prototype/20261008_162105.jpg) | ![Low-Fidelity Sheet 2 Part 1](deliverables/assignment-2/low-fidelity-prototype/PXL_20261012_182406717~2.jpg) | ![Low-Fidelity Sheet 2 Part 2](deliverables/assignment-2/low-fidelity-prototype/PXL_20261012_182406717.jpg) |
+| ![Low-Fidelity Sheet 1](deliverables/low-fidelity-prototype/20261008_162105.jpg) | ![Low-Fidelity Sheet 2 Part 1](deliverables/low-fidelity-prototype/PXL_20261012_182406717~2.jpg) | ![Low-Fidelity Sheet 2 Part 2](deliverables/low-fidelity-prototype/PXL_20261012_182406717.jpg) |
 
 ### 2. High-Fidelity Interactive Figma Prototype
 
@@ -81,9 +81,8 @@ In the subsequent heuristic inspection phase, the interface was mapped against *
 ```text
 AeroGuard/
 ├── deliverables/
-│   ├── assignment-2/
-│   │   ├── assignment-2-report.pdf            # Anonymized user research (I1–I4), persona, FR-01..FR-18 & prototype flows
-│   │   └── low-fidelity-prototype/            # Hand-drawn low-fidelity paper prototype sheets (3 scans)
+│   ├── A2 report.pdf                          # Anonymized user research (I1–I4), persona, FR-01..FR-18 & prototype flows
+│   ├── low-fidelity-prototype/                # Hand-drawn low-fidelity paper prototype sheets (3 scans)
 │   └── final-prototype/
 │       └── figma-link.txt                     # Link to interactive Figma prototype
 ├── docs/
