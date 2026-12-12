@@ -1,0 +1,16 @@
+# Large video recordings (>100 MB GitHub limit)
+HCI_A2/Persona video.mp4
+i240636_i240669_i240838_HCIFINAL/HCI project.mp4
+
+# Raw participant interview recordings, transcripts, and unredacted screenshots (privacy)
+HCI_A2/Interviews/
+HCI_A2/Assignment 2/Audio_interview_with_link.txt
+HCI_A2/Assignment 2/chat_person1.txt
+HCI_A2/Assignment 2/chat_person2.txt
+HCI_A2/Assignment 2/WhatsApp Image*.jpeg
+HCI_A2/Assignment 2/HCI downloads/Context/
+
+# Office lock/temp files
+~$*
+*.tmp
+.DS_Store
