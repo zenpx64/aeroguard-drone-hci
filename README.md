@@ -14,7 +14,7 @@ Human-centered mission control interface for disaster-response drone operations,
 Emergency drone operators work under time pressure, changing weather, degraded GPS/communications, and strict battery constraints while coordinating with incident command and ground rescue teams. Crowded displays or competing alerts increase cognitive load and risk unsafe launch decisions or delayed survivor handoffs.
 
 - **Primary user:** Trained emergency-response drone operator or monitoring officer supervising search coverage, aircraft health, thermal/RGB detections, and coordinate handoff to field teams.
-- **Explicit boundary:** Civilians are beneficiaries of rescue operations, not interface users. *(An early Assignment 2 draft explored a citizen-requester concept in `Persona_and_Video_Script.docx`, before the team aligned the formal Assignment 2 report and prototype around the trained operator role.)*
+- **Explicit boundary:** Civilians are beneficiaries of rescue operations, not interface users.
 
 ---
 
@@ -42,9 +42,9 @@ A two-sheet hand-drawn prototype mapped the end-to-end operator journey and expl
 - **Sheet 1 (`S1`–`S6b`):** Operator sign-in (`S1`/`S1e`), incident selection (`S2`/`S2e`), disaster map & offline fallback (`S3`/`S3e`), drone fleet assignment (`S4`/`S4e`), flight-path planning with no-fly-zone and out-of-bounds recovery (`S5`/`S5e1`/`S5e2`/`S5b`), and pre-flight system checks with launch gating and diagnostic failure recovery (`S6`/`S6a`/`S6e`/`S6b`).
 - **Sheet 2 (`S7`–`S17`):** Live Mission Home (`S7`), Survivor Verification & Rescue Handoff (`S8a`–`S10`, false-detection dismissal `S8a-err`, victim contact panel `S8b`), Hazard Alert & Detour Planning (`S11`–`S12b`, invalid-route error `S12a-err`), plus battery warnings (`S13`–`S15`), degraded GPS/link branches (`S-deg`, `S-err2`), emergency stop (`E-STOP`), and mission summary (`S17`).
 
-| Sheet 1 — Setup & Pre-Flight (`S1`–`S6b`) | Sheet 2 — Live Mission, Survivor & Hazard Flows (`S7`–`S12b`) |
-| :---: | :---: |
-| ![Low-Fidelity Sheet 1](HCI_A2/prototype/20261008_162105.jpg) | ![Low-Fidelity Sheet 2](HCI_A2/prototype/PXL_20261012_182406717~2.jpg) |
+| Sheet 1 — Setup & Pre-Flight (`S1`–`S6b`) | Sheet 2 (Part 1) — Live Mission, Survivor & Hazard (`S7`–`S12b`) | Sheet 2 (Part 2) — Battery, Failsafes & Completion (`S13`–`S17`) |
+| :---: | :---: | :---: |
+| ![Low-Fidelity Sheet 1](HCI_A2/prototype/20261008_162105.jpg) | ![Low-Fidelity Sheet 2 Part 1](HCI_A2/prototype/PXL_20261012_182406717~2.jpg) | ![Low-Fidelity Sheet 2 Part 2](HCI_A2/prototype/PXL_20261012_182406717.jpg) |
 
 ### 2. High-Fidelity Interactive Figma Prototype
 
@@ -62,7 +62,7 @@ The Figma prototype translates the two-sheet architecture into a dark-mode missi
 
 ## Usability Principles & Inspection
 
-In Assignment 3 (`AEROGUARD_Assignment_3_Ready_for_Screenshots.docx`), the interface was mapped against **Shneiderman's 8 Golden Rules (`S1`–`S8`)** and **Nielsen's 10 Usability Heuristics (`N1`–`N10`)**, explicitly separating overlapping criteria:
+In the subsequent heuristic inspection phase, the interface was mapped against **Shneiderman's 8 Golden Rules (`S1`–`S8`)** and **Nielsen's 10 Usability Heuristics (`N1`–`N10`)**, explicitly separating overlapping criteria:
 
 - **Consistency & Standards (`S1`, `N4`):** Persistent sidebar structure, labels, and active-section state across `S3`–`S7`; conventional `+`/`−` map zoom controls.
 - **Efficiency & Shortcuts (`S2`, `N7`):** Guided multi-step mission setup for new launches coexists with a direct *Live Mission* sidebar jump for an already active mission.
@@ -71,8 +71,7 @@ In Assignment 3 (`AEROGUARD_Assignment_3_Ready_for_Screenshots.docx`), the inter
 - **Control, Reversal & Memory Load (`S6`, `S7`, `S8`, `N6`):** Pause/Resume controls during live monitoring, explicit route approval rather than forced auto-routing, persistent mission/telemetry strip across views, and visible aircraft capability checklists (`AG-04` thermal vs. `AG-02` charge vs. `AG-06` offline).
 
 ### Current Project Status & Evidence Limits
-- **Completed:** User research (`I1`–`I4`), Assignment 2 report & low-fidelity paper prototypes, high-fidelity interactive Figma prototype, and 5-minute walkthrough recording (`HCI project.mp4`).
-- **In progress / incomplete in local files:** `AEROGUARD_Assignment_3_Ready_for_Screenshots.docx` contains the written heuristic evaluations for all 18 principles (`S1`–`S8`, `N1`–`N10`) with placeholder team metadata and screenshot slots awaiting final annotated Figma captures.
+- **Completed:** User research (`I1`–`I4`), Assignment 2 report & low-fidelity paper prototypes, and high-fidelity interactive Figma prototype.
 - **No fabricated metrics:** No formal quantitative usability test scores, SUS ratings, or field deployment metrics are claimed.
 
 ---
@@ -81,17 +80,14 @@ In Assignment 3 (`AEROGUARD_Assignment_3_Ready_for_Screenshots.docx`), the inter
 
 ```text
 AeroGuard/
-├── AEROGUARD_Assignment_3_Ready_for_Screenshots.docx  # Drafted 18-principle evaluation (awaiting screenshots)
 ├── HCI_A2/
 │   ├── Assignment 2/
-│   │   ├── Assignment2_HCI .pdf                       # Submitted Assignment 2 report (anonymized I1–I4 summaries)
-│   │   └── HCI downloads/Persona and video/           # Persona script & storyboard frames (seq0–seq11)
-│   └── prototype/                                     # Hand-drawn Sheet 1 & Sheet 2 scans
+│   │   └── Assignment2_HCI .pdf               # Anonymized user research (I1–I4), persona, FR-01..FR-18 & prototype flows
+│   └── prototype/                             # Hand-drawn low-fidelity paper prototype sheets (3 scans)
 ├── i240636_i240669_i240838_HCIFINAL/
-│   └── figma_link.txt                                 # Link to interactive Figma prototype
+│   └── figma_link.txt                         # Link to interactive Figma prototype
 ├── docs/
-│   └── images/                                        # High-fidelity prototype screenshots
-├── onyxstar_thermal_thermography_drone_uav_house_energy_loss_optris.png
+│   └── images/                                # High-fidelity Figma prototype screenshots
 ├── .gitignore
 └── README.md
 ```
