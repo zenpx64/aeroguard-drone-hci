@@ -35,7 +35,7 @@ From these interviews, the team derived **10 consolidated findings (`F1`–`F10`
 
 ## Design Process & Prototypes
 
-### 1. Low-Fidelity Paper Prototype (`HCI_A2/prototype/`)
+### 1. Low-Fidelity Paper Prototype (`deliverables/assignment-2/low-fidelity-prototype/`)
 
 A two-sheet hand-drawn prototype mapped the end-to-end operator journey and explicit error/recovery branches before high-fidelity UI work:
 
@@ -44,7 +44,7 @@ A two-sheet hand-drawn prototype mapped the end-to-end operator journey and expl
 
 | Sheet 1 — Setup & Pre-Flight (`S1`–`S6b`) | Sheet 2 (Part 1) — Live Mission, Survivor & Hazard (`S7`–`S12b`) | Sheet 2 (Part 2) — Battery, Failsafes & Completion (`S13`–`S17`) |
 | :---: | :---: | :---: |
-| ![Low-Fidelity Sheet 1](HCI_A2/prototype/20261008_162105.jpg) | ![Low-Fidelity Sheet 2 Part 1](HCI_A2/prototype/PXL_20261012_182406717~2.jpg) | ![Low-Fidelity Sheet 2 Part 2](HCI_A2/prototype/PXL_20261012_182406717.jpg) |
+| ![Low-Fidelity Sheet 1](deliverables/assignment-2/low-fidelity-prototype/20261008_162105.jpg) | ![Low-Fidelity Sheet 2 Part 1](deliverables/assignment-2/low-fidelity-prototype/PXL_20261012_182406717~2.jpg) | ![Low-Fidelity Sheet 2 Part 2](deliverables/assignment-2/low-fidelity-prototype/PXL_20261012_182406717.jpg) |
 
 ### 2. High-Fidelity Interactive Figma Prototype
 
@@ -52,9 +52,9 @@ The Figma prototype translates the two-sheet architecture into a dark-mode missi
 
 | Drone Fleet Assignment (`S4`) | Flight Path Planner (`S5`) |
 | :---: | :---: |
-| ![Drone Fleet Assignment](docs/images/drone-fleet-assignment.png) | ![Flight Path Planner](docs/images/flight-path-planner.png) |
+| ![Drone Fleet Assignment](docs/screenshots/drone-fleet-assignment.png) | ![Flight Path Planner](docs/screenshots/flight-path-planner.png) |
 | **Thermal Survivor Detection (`S8a`)** | **Landing Confirmation (`S17`)** |
-| ![Thermal Survivor Detection](docs/images/survivor-detection-thermal.png) | ![Landing Confirmation](docs/images/landing-confirmation.png) |
+| ![Thermal Survivor Detection](docs/screenshots/survivor-detection-thermal.png) | ![Landing Confirmation](docs/screenshots/landing-confirmation.png) |
 
 *(Screenshots above are captured from the team's Figma prototype walkthrough.)*
 
@@ -80,14 +80,14 @@ In the subsequent heuristic inspection phase, the interface was mapped against *
 
 ```text
 AeroGuard/
-├── HCI_A2/
-│   ├── Assignment 2/
-│   │   └── Assignment2_HCI .pdf               # Anonymized user research (I1–I4), persona, FR-01..FR-18 & prototype flows
-│   └── prototype/                             # Hand-drawn low-fidelity paper prototype sheets (3 scans)
-├── i240636_i240669_i240838_HCIFINAL/
-│   └── figma_link.txt                         # Link to interactive Figma prototype
+├── deliverables/
+│   ├── assignment-2/
+│   │   ├── assignment-2-report.pdf            # Anonymized user research (I1–I4), persona, FR-01..FR-18 & prototype flows
+│   │   └── low-fidelity-prototype/            # Hand-drawn low-fidelity paper prototype sheets (3 scans)
+│   └── final-prototype/
+│       └── figma-link.txt                     # Link to interactive Figma prototype
 ├── docs/
-│   └── images/                                # High-fidelity Figma prototype screenshots
+│   └── screenshots/                           # High-fidelity Figma prototype screenshots
 ├── .gitignore
 └── README.md
 ```
@@ -96,5 +96,5 @@ AeroGuard/
 
 ## How to View the Prototype
 
-1. Open the interactive design in Figma via `i240636_i240669_i240838_HCIFINAL/figma_link.txt` and switch to **Present** mode.
+1. Open the interactive design in Figma via `deliverables/final-prototype/figma-link.txt` and switch to **Present** mode.
 2. Follow the primary mission flow (*Overview → Incident Map → Drone Fleet → Route Planner → Pre-flight Checks → Live Mission → Detections → Rescue Handoff → Landing Confirmation*) or explore the pre-flight error (`S6e`), no-fly-zone (`S5e1`), and severe weather (`S11`) branches.
