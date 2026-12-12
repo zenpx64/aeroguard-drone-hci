@@ -56,7 +56,7 @@ The Figma prototype translates the two-sheet architecture into a dark-mode missi
 | **Thermal Survivor Detection (`S8a`)** | **Landing Confirmation (`S17`)** |
 | ![Thermal Survivor Detection](docs/images/survivor-detection-thermal.png) | ![Landing Confirmation](docs/images/landing-confirmation.png) |
 
-*(Screenshots above are captured directly from the team's 5-minute prototype walkthrough recording `i240636_i240669_i240838_HCIFINAL/HCI project.mp4`.)*
+*(Screenshots above are captured from the team's Figma prototype walkthrough.)*
 
 ---
 
@@ -81,21 +81,17 @@ In Assignment 3 (`AEROGUARD_Assignment_3_Ready_for_Screenshots.docx`), the inter
 
 ```text
 AeroGuard/
-├── Project Description (Updated).pdf                  # Course brief (Project 3: Disaster Management through Drones)
-├── Applied_HCI_Project_Rubric updated.docx            # Final project rubric
-├── Applied_HCI_Assignment_3.docx                      # Assignment 3 brief (Shneiderman & Nielsen)
 ├── AEROGUARD_Assignment_3_Ready_for_Screenshots.docx  # Drafted 18-principle evaluation (awaiting screenshots)
 ├── HCI_A2/
 │   ├── Assignment 2/
 │   │   ├── Assignment2_HCI .pdf                       # Submitted Assignment 2 report (anonymized I1–I4 summaries)
-│   │   └── HCI downloads/                             # Assignment brief, rubric, persona script, storyboard frames
-│   │   # (Raw interview transcripts/chats & unredacted screenshots excluded via .gitignore for participant privacy)
+│   │   └── HCI downloads/Persona and video/           # Persona script & storyboard frames (seq0–seq11)
 │   └── prototype/                                     # Hand-drawn Sheet 1 & Sheet 2 scans
 ├── i240636_i240669_i240838_HCIFINAL/
-│   ├── figma_link.txt                                 # Link to interactive Figma prototype
-│   └── HCI project.mp4                                # 5-minute prototype video (excluded in .gitignore >100 MB)
+│   └── figma_link.txt                                 # Link to interactive Figma prototype
 ├── docs/
 │   └── images/                                        # High-fidelity prototype screenshots
+├── onyxstar_thermal_thermography_drone_uav_house_energy_loss_optris.png
 ├── .gitignore
 └── README.md
 ```
